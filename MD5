@@ -1,0 +1,12 @@
+2db6cfb24ae9b81a8869fd1295373f80 *DESCRIPTION
+db13f59b677a8c377450002f7238ae55 *LICENSE
+af6373a42ec82d6a8c46b9265d139ba6 *NAMESPACE
+07d94ef64acb903298ed55d5fd4e4836 *R/palettes.R
+ffe3b00d7f5018f5c2d437b0bc921351 *R/scales.R
+583082d8f7bbda469103fbd904dd9c61 *README.md
+aedccc3a0814798c6de1f37d02c5e023 *man/figures/nudibranch_palettes.png
+0dc58db75e108a242594b7c84b430c6c *man/nudibranch_palette.Rd
+584c025569ec0da32e03a78e8e694e7d *man/nudibranch_palettes.Rd
+a7db24ebf2192c783bb474daea4b8e3f *man/print.nudibranch_palette.Rd
+9b374c92466dae9be175868fdeaa5583 *man/scale_colour_nudibranch.Rd
+aa0f48da4ec20bd1de33db1ef10105c3 *man/scale_fill_nudibranch.Rd
